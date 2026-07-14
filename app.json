@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Recordatorios con Alarma",
+    "slug": "reminders-alarm-app",
+    "version": "1.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.guillo2023jhub.remindersapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.guillo2023jhub.remindersapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icons": ["./assets/notification-icon.png"]
+        }
+      ]
+    ]
+  }
+}
